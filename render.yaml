@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: marubatsu-mcp
+    runtime: python
+    plan: free
+    buildCommand: echo ok
+    startCommand: python3 server.py
+    healthCheckPath: /healthz
